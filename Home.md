@@ -18,6 +18,10 @@ If you run into an enemy snake at all, you will lose. The last snake that is sti
 
 ![](https://i.gyazo.com/e64b8cda75055357dba4d6f5bc10d01e.gif)
 
+There is also a powerup you can get that makes your snake transparent and allows you to move through your own snake or enemy snakes without losing for a few seconds.
+
+![](https://i.gyazo.com/1bf9b1bebb7e9ebe47890380c5ab2600.gif)
+
 ## Hosting and Connecting
 
 To host a game, simply open the application, type in your local IPv4 address (or localhost) as well as a name, then press host.
