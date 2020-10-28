@@ -7,10 +7,16 @@ This application was created as a project for my network programming class. It h
 ## Game Rules
 
 All snakes start off with 3 segments. To gain more segments you need to eat the white fruit that appear randomly around the playing grid.
+
 ![](https://i.gyazo.com/64b8f5adb88f0b95cef9450e3dc40c63.gif)
 
-You are able to move through your own snake _one_ time and there will be a indicator on your snake to show that you have moved through a given location. If you move into your snake more than once you will lose. If you run into an enemy snake any amount of times you will lose.
+You are able to move through your own snake _one_ time and there will be a indicator on your snake to show that you have moved through a given location. If you move into your snake more than once you will lose.
 
+![](https://i.gyazo.com/81c07ec9d5827b355657beb0b54867ce.gif)
+
+If you run into an enemy snake at all, you will lose. The last snake that is still alive is the winner of the game.
+
+![](https://i.gyazo.com/e64b8cda75055357dba4d6f5bc10d01e.gif)
 
 ## Hosting and Connecting
 
